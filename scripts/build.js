@@ -9,6 +9,7 @@ await esbuild.build({
   entryPoints: ['src/main.jsx'],
   bundle: true,
   format: 'esm',
+  jsx: 'automatic',
   target: ['es2020'],
   sourcemap: true,
   outfile: 'dist/assets/app.js',
